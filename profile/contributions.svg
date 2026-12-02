@@ -8,7 +8,7 @@
 <text class="l" x="26" y="90" fill="#7a82a8">total contributions</text>
 <text class="v" x="218" y="72" fill="#c0caf5">6 days</text>
 <text class="l" x="218" y="90" fill="#7a82a8">longest streak</text>
-<text class="v" x="410" y="72" fill="#c0caf5">1 days</text>
+<text class="v" x="410" y="72" fill="#c0caf5">0 days</text>
 <text class="l" x="410" y="90" fill="#7a82a8">current streak</text>
 <text class="v" x="602" y="72" fill="#c0caf5">25</text>
 <text class="l" x="602" y="90" fill="#7a82a8">best day · Nov 06</text>
@@ -238,6 +238,7 @@
 <rect class="c" style="animation-delay:588ms" x="738" y="160" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Nov 11, 2026</title></rect>
 <rect class="c" style="animation-delay:600ms" x="752" y="160" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Nov 18, 2026</title></rect>
 <rect class="c" style="animation-delay:612ms" x="766" y="160" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Nov 25, 2026</title></rect>
+<rect class="c" style="animation-delay:624ms" x="780" y="160" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Dec 02, 2026</title></rect>
 <rect class="c" style="animation-delay:0ms" x="52" y="174" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Dec 04, 2025</title></rect>
 <rect class="c" style="animation-delay:12ms" x="66" y="174" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Dec 11, 2025</title></rect>
 <rect class="c" style="animation-delay:24ms" x="80" y="174" width="11" height="11" rx="2.5" fill="#252a40"><title>0 contributions on Dec 18, 2025</title></rect>
