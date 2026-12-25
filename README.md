@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/borshon07/borshon07/blob/e48ddd60bb03ea6aea0ab3ed89e859c98015c287/Borshon%20Roy_%20Code%2C%20Build%2C%20Grow.png" />
+  <img src="https://github.com/borshon07/borshon07/blob/0726f8cb0c691aaaf0ff02a7b6f518db9f6363c3/scripts/Gemini_Generated_Image_5c84d8105a6cf6a1.jpeg" />
 </div>
 
 <div align="center">
