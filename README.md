@@ -10,7 +10,7 @@
 
 ```bash
 $ whoami
-> Borshon Roy — MERN Stack Developer based in Bangladesh
+> Borshon Roy — Web Developer based in Bangladesh
 
 $ cat about.txt
 > Building modern, scalable, and user-friendly web applications.
