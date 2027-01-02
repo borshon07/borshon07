@@ -17,7 +17,7 @@
 
 ```yaml
 name      : Borshon Roy
-role      : Web Developer
+role      : MERN Stack Developer
 location  : Bangladesh
 education : Computer Science & Technology
 status    : ONLINE
