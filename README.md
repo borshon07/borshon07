@@ -1,171 +1,99 @@
-
 <div align="center">
 
-  <img src="https://github.com/borshon07/borshon07/blob/5c74ec59df0fadeb282cc181a2f3c6a59712fc6c/scripts/GitHub%20banner%20Image.jpeg" width="100%" alt="Borshon Roy GitHub Banner" />
+<img src="https://github.com/borshon07/borshon07/blob/5c74ec59df0fadeb282cc181a2f3c6a59712fc6c/scripts/GitHub%20banner%20Image.jpeg" width="100%" alt="Borshon Roy Banner" />
 
-  <br/>
+<img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=42&duration=3500&pause=2500&color=FF3333&center=true&vCenter=true&width=650&height=85&lines=borshon%40root%3A~%24" alt="Cyber Terminal Identity" />
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=100&lines=Hi+there%2C+I'm+Borshon+Roy;MERN+Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Next.js+%7C+TypeScript;Turning+Ideas+Into+Code" alt="Typing SVG" />
+<br/>
 
-  <br/>
-
-  **MERN Stack Developer | Bangladesh 🇧🇩**
-
-  <p>
-    <a href="https://borshon-roy-2-1.vercel.app/">Portfolio</a> •
-    <a href="https://www.linkedin.com/in/borshon-roy09/">LinkedIn</a> •
-    <a href="https://github.com/borshon07">GitHub</a>
-  </p>
+<img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=19&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&height=40&lines=root%40borshon%3A~%23+.%2Fboot.sh;%5BOK%5D+Web+Developer;%5BOK%5D+Cybersecurity+Explorer;%5BOK%5D+Systems+Programming+Learner;%5BACCESS+GRANTED%5D+Welcome+to+my+profile." alt="Cyber Terminal Introduction" />
 
 </div>
 
+
 ---
 
-## 👨‍💻 `whoami`
+## `root@borshon:~# whoami`
 
-```bash
-$ whoami
-
-> Borshon Roy
-> MERN Stack Developer
-> Based in Dinajpur, Bangladesh 🇧🇩
-
-$ cat about.txt
-
-> Building modern and responsive web applications.
-> Turning ideas into practical digital experiences.
-> Interested in full-stack development and problem-solving.
-> Focused on clean code and continuous improvement.
-
-$ status --current
-
-> 🚀 Building real-world full-stack projects
-> ⚡ Working with JavaScript & TypeScript
-> 💻 Exploring Next.js and modern web technologies
-> 🌱 Improving backend development skills
-> 🎯 Focused on becoming a better developer
-> ☕ Coffee → Code → Repeat
+```yaml
+name      : Borshon Roy
+role      : Web Developer
+location  : Bangladesh
+education : Computer Science & Technology
+status    : ONLINE
 ```
 
----
+## `root@borshon:~# cat about.txt`
 
-## 🧰 `TECH STACK`
+```diff
++ Building modern web applications.
++ Interested in technology and problem-solving.
++ Exploring cybersecurity and system-level programming.
++ Learning, experimenting, and improving every day.
+```
 
-### 💻 Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="Programming Languages" />
-</p>
-
-### 🎨 Frontend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend Technologies" />
-</p>
-
-### ⚙️ Backend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Technologies" />
-</p>
-
-### 🗄️ Database & Authentication
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="Database" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Better_Auth-Authentication-333333?style=for-the-badge" alt="Better Auth" />
-  <img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens" alt="JWT" />
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman,figma,vercel&theme=dark" alt="Tools and Platforms" />
-</p>
-
-### 🔌 Other Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/REST_APIs-Integration-58A6FF?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Stripe-Payments-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-</p>
-
----
-
-## 📊 `GITHUB ANALYTICS`
+## `root@borshon:~# ls ./arsenal`
 
 <div align="center">
 
-  <img height="180" src="profile/stats.svg" alt="GitHub Stats" />
-  <img height="180" src="profile/top-langs.svg" alt="Top Languages" />
+**`drwxr-xr-x  languages/`**
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="JavaScript, TypeScript, HTML and CSS" />
+
+**`drwxr-xr-x  frontend/`**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="React, Next.js and Tailwind CSS" />
+
+**`drwxr-xr-x  backend/`**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Node.js, Express and MongoDB" />
+
+**`drwxr-xr-x  tools/`**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Figma and Vercel" />
 
 </div>
 
----
+## `root@borshon:~# ps aux | grep focus`
 
-## 🧭 `CONTRIBUTION ACTIVITY`
+```text
+PID    PROCESS               STATE      DETAILS
+001    web-development       RUNNING    React, Next.js, TypeScript
+002    backend-engineering   RUNNING    Node.js, Express, MongoDB
+003    cybersecurity         LEARNING   Security fundamentals
+004    systems-programming   LEARNING   Low-level concepts
+```
+
+## `root@borshon:~# cat /etc/philosophy.conf`
+
+```ini
+[code]
+style    = clean, maintainable
+learning = concepts over memorized syntax
+
+[mindset]
+projects = practical
+curiosity = always
+```
+
+## `root@borshon:~# ./connect.sh --all`
+
+<pre>
+[*] Scanning for open channels...
+
+PORT      STATE   SERVICE     TARGET
+443/tcp   open    portfolio   <a href="https://borshon-roy.vercel.app/">borshon-roy.vercel.app</a>
+443/tcp   open    linkedin    <a href="https://www.linkedin.com/in/borshon-roy09/">in/borshon-roy09</a>
+443/tcp   open    github      <a href="https://github.com/borshon07">borshon07</a>
+25/tcp    open    email       <a href="mailto:borshonroy73@gmail.com">borshonroy73@gmail.com</a>
+
+[+] Connection ready. Say hello!
+</pre>
+
+---
 
 <div align="center">
 
-  <img src="profile/contributions.svg" alt="Contribution Activity" width="100%" />
-
-</div>
-
----
-
-## 🏗️ `WHAT I BUILD`
-
-<div align="center">
-
-  <img src="profile/what-i-build.svg" alt="What I Build" width="100%" />
-
-</div>
-
----
-
-## 🕹️ `CONTRIBUTION PACMAN`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borshon07/borshon07/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borshon07/borshon07/output/pacman-contribution-graph.svg">
-  <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/borshon07/borshon07/output/pacman-contribution-graph.svg" width="100%" />
-</picture>
-
----
-
-## 📮 `LET'S CONNECT`
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/borshon-roy09/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-
-  <a href="https://github.com/borshon07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-  <a href="https://borshon-roy-2-1.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-
-  <a href="mailto:borshonroy73@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
-  <a href="https://leetcode.com/u/longshoot09/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-
-  <br/><br/>
-
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=BUILD+%E2%80%A2+LEARN+%E2%80%A2+IMPROVE;KEEP+CODING%2C+KEEP+GROWING" alt="Closing Message" />
-
-  <br/><br/>
-
-  **Thanks for visiting my profile! ⭐**
+<img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=16&duration=3000&pause=1000&color=00FF9F&center=true&vCenter=true&width=550&height=35&lines=root%40borshon%3A~%23+echo+%22Stay+curious.+Keep+building.%22;root%40borshon%3A~%23+exit" alt="Stay curious. Keep building." />
 
 </div>
